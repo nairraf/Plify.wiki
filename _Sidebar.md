@@ -1,4 +1,4 @@
-# Pages
+# Plify Documentation
 - [Home](Home)
 - [Development - Guidelines](Development)
-- [Development - Modules](dev_modules)
+- [Development - Modules](Development_Modules)
