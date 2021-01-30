@@ -1,4 +1,4 @@
 # Pages
 - [Home](Home)
-- [Development - Guidelines](Development.md)
-- [Development - Modules](dev_modules.md)
+- [Development - Guidelines](Development)
+- [Development - Modules](dev_modules)
